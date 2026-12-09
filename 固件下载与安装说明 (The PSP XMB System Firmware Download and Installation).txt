@@ -1,0 +1,126 @@
+﻿【先看这条】双击启动器时若 Windows 提示「已保护你的电脑」或杀毒软件报警，这是 PyInstaller 单文件打包的误报。点「更多信息」→「仍要运行」，或把整个 PSP_ARK 文件夹加入杀毒软件白名单后再启动即可。
+
+署名与致谢：本说明由 Marco 整理，基于 PPSSPP（hrydgard）与 ARK-4（ARK-4 Team）两个开源项目。
+
+==================================================
+ 固件下载与安装说明（中文）
+==================================================
+
+本包不包含任何索尼公司的系统文件。要运行 XMB 主界面，你需要自己下载并安装 PSP 6.61 官方系统更新程序。
+
+【路径怎么写】
+下面所有路径都是完整路径，开头统一写成 X:\XXX\PSP_ARK\...
+    X   = 你把本文件夹放在哪个盘（C / D / E / U 盘都行）
+    XXX = 从盘符到 PSP_ARK 之间的目录（比如 Users\你的名字\Desktop）
+比如你的文件夹在 C:\Users\marco\Desktop\PSP_ARK\，
+那么下面所有 X:\XXX\PSP_ARK\ 就是指这个位置。
+
+【一、下载固件】
+
+官方下载地址（索尼官方更新服务器）：
+    http://du01.psp.update.playstation.org/update/psp/image/us/2014_1212_6be8878f475ac5b1a499b95ab2f7d301/EBOOT.PBP
+
+用浏览器打开上面的链接，会下载一个约 32 MB 的文件，名为 EBOOT.PBP。
+把它保存到一个好找的位置，比如桌面。
+
+如果链接打不开，可到 PPSSPP 官网文档页找同一个官方地址：
+    https://www.ppsspp.org/docs/getting-started/how-to-run-the-xmb/
+
+【二、安装固件】
+
+第 1 步：打开程序
+    双击 X:\XXX\PSP_ARK\PPSSPPWindows64.exe，进入 PPSSPP 主界面。
+
+第 2 步：进入设置（两种方法任选其一）
+    方法一：点击屏幕右上角的「游戏设置」按钮（扳手图标）。
+    方法二：点击顶部菜单栏的「游戏设置(G)」，在展开的菜单里选择「更多设置」。
+    两种方法打开的是同一个设置页面，效果完全一样。
+
+第 3 步：找到 PSP 固件选项
+    在设置页面左侧点击「系统设置」，右侧会列出详细设置项。
+    在右侧详细列表里找到并点击「PSP 固件 (XMB)」选项。
+
+第 4 步：安装固件
+    点击「PSP 固件 (XMB)」后，在右侧点「安装 PSP 固件更新」。
+    在弹出的文件窗口里，选中刚才下载的 EBOOT.PBP，点击安装，等待完成。
+
+第 5 步：确认装好
+    PPSSPP 会把固件解压到：
+        X:\XXX\PSP_ARK\memstick\PSP\NAND\flash0
+    这个目录里出现 vshmain.prx 文件，说明固件装好了。
+
+【三、然后就能玩了】
+
+双击本目录下的 PSP原生系统启动器.exe
+    -> 弹出标题为 Marco 的窗口，选好渲染倍率与是否全屏后点「运行」，
+       即直接进入 XMB 主界面。默认 4x + 全屏。
+
+【四、常见问题】
+
+- 没装固件就启动，会报「vshmain.prx 缺失」——这是正常的，按上面第二步装完固件就好。
+- 第一次进 XMB 可能弹一个区码错误，按 ○ 键关掉即可。
+- 游戏请自己准备，放法和路径详见 README.md。
+
+
+==================================================
+ The PSP XMB System Firmware Download and Installation（English）
+==================================================
+
+READ THIS FIRST: If Windows shows "Windows protected your PC" or your antivirus flags the launcher, this is a false positive from PyInstaller's single-file packaging. Click "More info" -> "Run anyway", or add the whole PSP_ARK folder to your antivirus whitelist before running.
+
+署名与致谢 / Credits: This guide was prepared by Marco, based on PPSSPP (hrydgard) and ARK-4 (ARK-4 Team).
+
+This package contains NO Sony system files. To run the PSP XMB menu, you need to download and install the official PSP 6.61 system update yourself.
+
+【How to read the paths】
+All paths below are full paths and start with X:\XXX\PSP_ARK\...
+    X   = the drive where you extracted this folder (C, D, E, U, etc.)
+    XXX = the folders between the drive and PSP_ARK (e.g. Users\YourName\Desktop)
+Example: if your folder is at C:\Users\marco\Desktop\PSP_ARK\,
+         then every X:\XXX\PSP_ARK\ below refers to that location.
+
+【1. Download the firmware】
+
+Official download (Sony's official update server):
+    http://du01.psp.update.playstation.org/update/psp/image/us/2014_1212_6be8878f475ac5b1a499b95ab2f7d301/EBOOT.PBP
+
+Open the link in a browser. It downloads a ~32 MB file named EBOOT.PBP.
+Save it somewhere easy to find, e.g. your Desktop.
+
+If the link does not open, the same official URL is listed on the PPSSPP docs page:
+    https://www.ppsspp.org/docs/getting-started/how-to-run-the-xmb/
+
+【2. Install the firmware】
+
+Step 1: Open the program
+    Double-click X:\XXX\PSP_ARK\PPSSPPWindows64.exe to open PPSSPP.
+
+Step 2: Open the settings (either of two ways)
+    Method 1: click the "Game settings" button (wrench icon) in the upper-right of the screen.
+    Method 2: click "Game(G)" in the top menu bar, then choose "More settings" from the menu.
+    Both open the same settings page - the result is identical.
+
+Step 3: Find the PSP firmware option
+    On the settings page, click "System" on the left side; the detailed settings appear on the right.
+    In the list on the right, find and click the "PSP Firmware (XMB)" option.
+
+Step 4: Install the firmware
+    After clicking "PSP Firmware (XMB)", click "Install PSP firmware update" on the right.
+    In the file dialog, select the EBOOT.PBP you downloaded, click Install, and wait for it to finish.
+
+Step 5: Confirm success
+    PPSSPP unpacks the firmware to:
+        X:\XXX\PSP_ARK\memstick\PSP\NAND\flash0
+    A file named vshmain.prx appears there - the firmware is installed.
+
+【3. Now you can play】
+
+Double-click PSP原生系统启动器.exe in this folder
+    -> A window titled Marco pops up. Choose rendering scale and fullscreen,
+       then click "Run" to boot straight into XMB. Defaults to 4x + fullscreen.
+
+【4. FAQ】
+
+- Starting without the firmware shows "vshmain.prx missing" - normal. Just install the firmware as in step 2.
+- A region-code error may pop up on first launch - press O to dismiss it.
+- Games are not included; see README.md for where to put them.
